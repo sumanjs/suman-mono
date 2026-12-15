@@ -33,7 +33,7 @@
     "chalk": "^2.4.1",
     "mkdirp": "^0.5.1",
     "residence": "latest",
-    "rimraf": "^2.6.0",
+    "rimraf": "^6.1.5",
     "suman-browser-polyfills": "latest"
   },
   "optionalDependencies": {},
